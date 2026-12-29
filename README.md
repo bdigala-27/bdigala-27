@@ -50,24 +50,23 @@ I'm a Senior Software Engineer at **EY** based in Hyderabad, India, with **4.5+ 
 
 ## 🏆 Certifications & Recognition
 
-- **AWS Certified Solutions Architect – Associate** · 2025–2028
-- **EY Impact Award** · 2026
-- **Infor Excellence Award** · 2023
+![AWS Solutions Architect Associate](https://img.shields.io/badge/AWS%20Solutions%20Architect-Associate-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![EY Impact Award 2026](https://img.shields.io/badge/EY%20Impact%20Award-2026-333333?style=for-the-badge&logoColor=white)
+![Infor Excellence Award 2023](https://img.shields.io/badge/Infor%20Excellence%20Award-2023-A32B38?style=for-the-badge)
+
+- AWS Certified Solutions Architect – Associate · 2025–2028
+- EY Impact Award · 2026
+- Infor Excellence Award · 2023
 
 ## 📊 GitHub Stats
 
-![GitHub statistics](https://github-readme-stats.vercel.app/api?username=bdigala-27&theme=dark&hide_border=true&include_all_commits=true&count_private=false)
-
 ![GitHub contribution streak](https://github-readme-streak-stats.herokuapp.com/?user=bdigala-27&theme=dark&hide_border=true)
 
-![Most-used public repository languages](https://github-readme-stats.vercel.app/api/top-langs/?username=bdigala-27&theme=dark&hide_border=true&layout=compact)
-
-## 🏆 GitHub Trophies
-
-![GitHub trophies](https://github-profile-trophy.vercel.app/?username=bdigala-27&theme=darkhub&no-frame=true&no-bg=true&margin-w=6)
+[View my full contribution history and public repos](https://github.com/bdigala-27#js-contribution-activity)
 
 ---
 
 **Let's connect and build something meaningful.**
 
-[![Profile views](https://visitcount.itsvg.in/api?id=bdigala-27&icon=0&color=0)](https://visitcount.itsvg.in)
+[![Portfolio](https://img.shields.io/badge/Portfolio-202833?style=for-the-badge&logo=githubpages&logoColor=white)](https://bdigala-27.github.io/index)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bdigala27/)
